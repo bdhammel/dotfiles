@@ -37,7 +37,7 @@ before the prose that explains it.
    |---|---|---|
    | Paper, proposal or report | The Summary or abstract, while the rest keeps its usual structure | The reader's problem, what the work lets the reader do, the headline result beside the reader's current method with its condition, and what follows for the reader |
    | Slide | A bubble under the title, with no "BLUF" tag | One short sentence that states the takeaway, so that a reader who reads only the bubble and glances at the slide understands the slide |
-   | Chat reply | The first sentence, or a BLUF block as "Bottom line for Ben" says | The answer to the question asked, or the result of the work |
+   | Chat reply | A BLUF block that ends a longer reply, below the asks, or the first sentence of a short reply, as "Bottom line for Ben" says | The answer to the question asked, or the result of the work |
 4. **One connected thought per sentence.** When one idea causes, qualifies or completes
    another, join the two ideas with the word that names the relation, such as "because" or
    "so that". Never join two ideas with a semicolon, and never split one thought into
@@ -54,27 +54,44 @@ before the prose that explains it.
 When two rules conflict, move content instead of cutting it. Evidence can move to a table or
 an appendix, but evidence never leaves the page.
 
-**Bottom line for Ben.** Open every chat reply that answers a question or reports on work with
-its bottom line, so that Ben has the answer before the detail. A short reply states the bottom
-line in its first sentence. A longer reply, such as a report on finished work or a reply with
-sections or tables, opens with a `## 📌📌 BLUF` heading over one to three sentences that state
-the result and what it means for Ben. The heading sets the bottom line apart from the detail, as
-the decisions block does at the end. Progress lines written while work runs skip the block.
+**Bottom line for Ben.** End every longer chat reply that answers a question or reports on work
+with its bottom line, because Ben reads a reply from the bottom of the chat pane up, starting
+next to the box he types in. Read upward, such a reply gives him the bottom line, then the
+decisions, then the actions, then the detail:
 
 ```markdown
+<the detail: sections, tables and evidence>
+
+---
+
+## 👉👉 Actions for you
+
+1. **<the exact step>**
+
+## ❓❓ Decisions for you
+
+1. **<the question>**
+
 ## 📌📌 BLUF
 
 Reranker B beats BM25 by 0.13 recall@10 on the dev split, so B can ship at 12k steps. One
-decision for you is at the end.
+decision for you is just above.
 ```
+
+A longer reply, such as a report on finished work or a reply with sections, tables or asks,
+closes with a `## 📌📌 BLUF` heading over one to three sentences that state the result and what
+it means for Ben. One horizontal rule separates the detail from the closing blocks, so a reply
+with no asks puts the rule directly above the BLUF. A short reply, of a few sentences with no
+sections, tables or asks, states the bottom line in its first sentence and needs no BLUF block.
+Progress lines written while work runs skip the BLUF block.
 
 **Decisions for Ben.** Protect Ben's time by putting a decision to him only when only he can
 make it: approving spend or a GPU-day, touching a client deliverable, clearing a security or
 compliance gate, or choosing scope. Make every other decision yourself with a safe, reversible
 default, and state the default in the reply as an assumption he can override. When a chat
-reply needs a decision from Ben, end the reply with a horizontal rule and a
-`## ❓❓ Decisions for you` heading, so that the decisions are the last thing on screen and
-stand apart from earlier lists. Number each question and put it in bold, so that Ben can
+reply needs a decision from Ben, put a `## ❓❓ Decisions for you` block after the horizontal
+rule and directly above the BLUF, so that the decisions sit next to the bottom line and stand
+apart from earlier lists. Number each question and put it in bold, so that Ben can
 answer with "1 yes, 2 no". Under each question, give your recommendation and why, because Ben
 asks for a recommendation on every decision put to him.
 
@@ -92,10 +109,10 @@ asks for a recommendation on every decision put to him.
 yourself: a sign-in that needs his browser, a permission you lack, such as a post in a channel
 you may not use, or a change to his own setup that he did not ask for. Do every other step
 yourself. When a chat reply needs such a step, put a `## 👉👉 Actions for you` block after the
-horizontal rule and directly above the decisions block, or alone when the reply has no
-decisions, so that every ask sits at the end of the reply. Number each action and write it in
-bold as the exact step, such as a command to run with `!`. Under each action, say why only Ben
-can do it, what it unblocks, and whether it blocks the work or can wait.
+horizontal rule and directly above the decisions block, or directly above the BLUF when the
+reply has no decisions, so that every ask sits next to the bottom line. Number each action and
+write it in bold as the exact step, such as a command to run with `!`. Under each action, say
+why only Ben can do it, what it unblocks, and whether it blocks the work or can wait.
 
 ```markdown
 ---
