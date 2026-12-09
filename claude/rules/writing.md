@@ -23,14 +23,21 @@ before the prose that explains it.
    "these", "those", "it" or "which" on its own to refer back to an idea or an earlier
    sentence. Name the referent instead, as in "this hyperparameter sweep shows", not "this
    shows".
-3. **Subject and conclusion first, example next.** The first sentence of a document names its
-   subject in words the reader knew before opening the document, such as "This document
-   compares two retrieval pipelines on support-ticket search". The second sentence states the
-   conclusion. Each later section and paragraph opens on its conclusion and says how that
-   conclusion follows from the paragraph before. When you explain how a method works, follow
-   the conclusion with one worked example on the smallest real input that shows the method at
-   work, such as one support ticket passing through both pipelines. Then give the general
-   rule.
+3. **Bottom line up front, example next.** Open every piece of writing on its bottom line up
+   front (BLUF), which is the conclusion a reader takes away from the opening alone. The first
+   sentence of a document names its subject in words the reader knew before opening the
+   document, such as "This document compares two retrieval pipelines on support-ticket
+   search". The second sentence states the conclusion. Each later section and paragraph opens
+   on its conclusion and says how that conclusion follows from the paragraph before. When you
+   explain how a method works, follow the conclusion with one worked example on the smallest
+   real input that shows the method at work, such as one support ticket passing through both
+   pipelines. Then give the general rule. The bottom line takes the shape of its medium:
+
+   | Medium | Where the bottom line goes | What it holds |
+   |---|---|---|
+   | Paper, proposal or report | The Summary or abstract, while the rest keeps its usual structure | The reader's problem, what the work lets the reader do, the headline result beside the reader's current method with its condition, and what follows for the reader |
+   | Slide | A bubble under the title, with no "BLUF" tag | One short sentence that states the takeaway, so that a reader who reads only the bubble and glances at the slide understands the slide |
+   | Chat reply | The first sentence, or a BLUF block as "Bottom line for Ben" says | The answer to the question asked, or the result of the work |
 4. **One connected thought per sentence.** When one idea causes, qualifies or completes
    another, join the two ideas with the word that names the relation, such as "because" or
    "so that". Never join two ideas with a semicolon, and never split one thought into
@@ -46,6 +53,20 @@ before the prose that explains it.
 
 When two rules conflict, move content instead of cutting it. Evidence can move to a table or
 an appendix, but evidence never leaves the page.
+
+**Bottom line for Ben.** Open every chat reply that answers a question or reports on work with
+its bottom line, so that Ben has the answer before the detail. A short reply states the bottom
+line in its first sentence. A longer reply, such as a report on finished work or a reply with
+sections or tables, opens with a `## 📌📌 BLUF` heading over one to three sentences that state
+the result and what it means for Ben. The heading sets the bottom line apart from the detail, as
+the decisions block does at the end. Progress lines written while work runs skip the block.
+
+```markdown
+## 📌📌 BLUF
+
+Reranker B beats BM25 by 0.13 recall@10 on the dev split, so B can ship at 12k steps. One
+decision for you is at the end.
+```
 
 **Decisions for Ben.** Protect Ben's time by putting a decision to him only when only he can
 make it: approving spend or a GPU-day, touching a client deliverable, clearing a security or
