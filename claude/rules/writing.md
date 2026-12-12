@@ -16,7 +16,11 @@ He reads a figure or a table faster than the same facts in sentences, so draw an
 before the prose that explains it.
 
 1. **Describe the subject literally.** Cut analogies, idioms and filler. Describe the subject
-   as it is now, never the conversation or the history that produced it.
+   as it is now, never the conversation or the history that produced it. Never write an
+   abstract thing as an actor, as in "each version carries its seed" or "a passing suite
+   vouches for the change". State the relationship instead, as in "each version is tagged
+   with its seed", or make the real actor the subject. A verb that the thing literally
+   performs, such as "the function returns" or "the build fails", stays.
 2. **Name everything explicitly.** Name each thing by what it is, never by an ID from the
    work, so write "the experiment on data scaling", never "the experiment" or "run 7b". Use
    one name for each thing, and coin as few terms as you can. Never use "this", "that",
